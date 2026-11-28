@@ -252,12 +252,6 @@
 "intent": ""
 },
 {
-"keyword": "stick iptv 4k",
-"slug": "stick-iptv-4k",
-"volume": 30,
-"intent": ""
-},
-{
 "keyword": "tivione iptv review",
 "slug": "tivione-iptv-review",
 "volume": 30,
@@ -1284,12 +1278,6 @@
 "intent": ""
 },
 {
-"keyword": "iptv app chromebook",
-"slug": "iptv-app-chromebook",
-"volume": 20,
-"intent": ""
-},
-{
 "keyword": "iptv app chromecast support",
 "slug": "iptv-app-chromecast-support",
 "volume": 20,
@@ -1328,12 +1316,6 @@
 {
 "keyword": "iptv app for windows 11",
 "slug": "iptv-app-for-windows-11",
-"volume": 20,
-"intent": ""
-},
-{
-"keyword": "iptv app laptop",
-"slug": "iptv-app-laptop",
 "volume": 20,
 "intent": ""
 },
@@ -3906,12 +3888,6 @@
 "intent": ""
 },
 {
-"keyword": "iptv buy online",
-"slug": "iptv-buy-online",
-"volume": 10,
-"intent": ""
-},
-{
 "keyword": "iptv codes kopen",
 "slug": "iptv-codes-kopen",
 "volume": 10,
@@ -3968,12 +3944,6 @@
 {
 "keyword": "iptv is dat legaal",
 "slug": "iptv-is-dat-legaal",
-"volume": 10,
-"intent": ""
-},
-{
-"keyword": "iptv maand abonnement",
-"slug": "iptv-maand-abonnement",
 "volume": 10,
 "intent": ""
 },
@@ -4404,12 +4374,6 @@
 "intent": ""
 },
 {
-"keyword": "iptv stream apple tv",
-"slug": "iptv-stream-apple-tv",
-"volume": 10,
-"intent": ""
-},
-{
 "keyword": "iptv stream player epg",
 "slug": "iptv-stream-player-epg",
 "volume": 10,
@@ -4454,12 +4418,6 @@
 {
 "keyword": "iptv subscription trial",
 "slug": "iptv-subscription-trial",
-"volume": 10,
-"intent": ""
-},
-{
-"keyword": "iptv subscriptions",
-"slug": "iptv-subscriptions",
 "volume": 10,
 "intent": ""
 },
@@ -4664,12 +4622,6 @@
 {
 "keyword": "nova iptv app",
 "slug": "nova-iptv-app",
-"volume": 10,
-"intent": ""
-},
-{
-"keyword": "nvidia shield iptv setup",
-"slug": "nvidia-shield-iptv-setup",
 "volume": 10,
 "intent": ""
 },
@@ -5118,18 +5070,6 @@
 "intent": ""
 },
 {
-"keyword": "4k epg iptv dutch",
-"slug": "4k-epg-iptv-dutch",
-"volume": 0,
-"intent": ""
-},
-{
-"keyword": "4k iptv kopen",
-"slug": "4k-iptv-kopen",
-"volume": 0,
-"intent": ""
-},
-{
 "keyword": "4k iptv whatsapp",
 "slug": "4k-iptv-whatsapp",
 "volume": 0,
@@ -5354,12 +5294,6 @@
 {
 "keyword": "abonnement iptv premium avis",
 "slug": "abonnement-iptv-premium-avis",
-"volume": 0,
-"intent": ""
-},
-{
-"keyword": "abonnement iptv premium mag",
-"slug": "abonnement-iptv-premium-mag",
 "volume": 0,
 "intent": ""
 },
@@ -5690,12 +5624,6 @@
 {
 "keyword": "android iptv box yazılım",
 "slug": "android-iptv-box-yazlm",
-"volume": 0,
-"intent": ""
-},
-{
-"keyword": "android iptv kopen",
-"slug": "android-iptv-kopen",
 "volume": 0,
 "intent": ""
 },
